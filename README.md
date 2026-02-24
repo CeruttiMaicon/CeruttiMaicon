@@ -2,9 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Maicon%20Cerutti&fontSize=90&fontAlignY=35&animation=twinkling&fontColor=fff" alt="Header" />
 
-### 👋 Olá, seja bem-vindo ao meu perfil!
+### 👋 Hello, welcome to my profile!
 
-[![Profile Views](https://komarev.com/ghpvc/?username=CeruttiMaicon&label=Visualizações&color=0e75b6&style=flat)](https://github.com/CeruttiMaicon)
+[![Profile Views](https://komarev.com/ghpvc/?username=CeruttiMaicon&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/CeruttiMaicon)
 [![GitHub followers](https://img.shields.io/github/followers/CeruttiMaicon?style=social)](https://github.com/CeruttiMaicon)
 [![GitHub User's stars](https://img.shields.io/github/stars/CeruttiMaicon?style=social)](https://github.com/CeruttiMaicon)
 
@@ -12,38 +12,38 @@
 
 ---
 
-## 🚀 Sobre mim
+## 🚀 About me
 
-Sou **Engenheiro de Software** trabalhando como programador na [Multiplier](https://multiplier.com.br/) em **Jaraguá do Sul, Brasil** 🌆
+I'm a **Software Engineer** working as a programmer at [Multiplier](https://multiplier.com.br/) in **Jaraguá do Sul, Brazil** 🌆
 
-- 💜 **Stack favorita:** Laravel + PHPUnit + GraphQL + Vue + TailwindCSS
-- 🤝 Gosto de contribuir em projetos open source
-- 📚 Mantenho minha documentação em [ceruttimaicon.js.org](https://ceruttimaicon.js.org/)
-- 🐕 Curiosidade: tenho duas cachorrinhas, **Zoe** e **Poppy**
-- ☕ Café é combustível para código
+- 💜 **Favorite stack:** Laravel + PHPUnit + GraphQL + Vue + TailwindCSS
+- 🤝 I like to contribute to open source projects
+- 📚 I maintain my documentation at [ceruttimaicon.js.org](https://ceruttimaicon.js.org/)
+- 🐕 Fun fact: I have two dogs, **Zoe** and **Poppy**
+- ☕ Coffee is fuel for code
 
 ---
 
-## 📬 Contato
+## 📬 Contact
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/maicon.cerutti/)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/CeruttiMaicon)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maicon-cerutti/)
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/CeruttiMaicon)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://web.whatsapp.com/send?phone=5547984294833&text=Olá)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://web.whatsapp.com/send?phone=5547984294833&text=Hello)
 
 ---
 
-## 💻 Tecnologias
+## 💻 Technologies
 
-### Frameworks & Bibliotecas
+### Frameworks & Libraries
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Vue](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 
-### Linguagens
+### Languages
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
@@ -51,33 +51,33 @@ Sou **Engenheiro de Software** trabalhando como programador na [Multiplier](http
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Bancos de Dados
+### Databases
 
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
 
-### Ferramentas & Cloud
+### Tools & Cloud
 
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 
-### Sistemas Operacionais
+### Operating Systems
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Zorin OS](https://img.shields.io/badge/Zorin_OS-0CC1F3?style=for-the-badge&logo=zorin&logoColor=white)
 ![Pop!_OS](https://img.shields.io/badge/Pop!_OS-48B9C7?style=for-the-badge&logo=Pop!_OS&logoColor=white)
 
-### Games (só por diversão 😄)
+### Games (just for fun 😄)
 
 ![Riot Games](https://img.shields.io/badge/Riot_Games-D32936?style=for-the-badge&logo=riot-games&logoColor=white)
 
 ---
 
-## 📊 Estatísticas do GitHub
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -92,7 +92,7 @@ Sou **Engenheiro de Software** trabalhando como programador na [Multiplier](http
 
 ---
 
-## 🏆 Troféus do GitHub
+## 🏆 GitHub Trophies
 
 <div align="center">
 
